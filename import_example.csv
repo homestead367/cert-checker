@@ -1,0 +1,40 @@
+domain,port,label,ip
+partsxpressnet.com,443,Cloudflare DNS,
+partsxpressnet.com,443,Origin Server 1,104.218.145.145
+miccbusiness.auroraparts.com,443,Cloudflare DNS,
+miccbusiness.auroraparts.com,443,Origin Server 1,104.218.145.147
+fleetperform.com,443,Cloudflare DNS,
+fleetperform.com,443,Origin Server 1,104.218.145.145
+myauroraplus.com,443,Cloudflare DNS,
+myauroraplus.com,443,Origin Server 1,104.218.145.145
+auroraparts.com,443,Cloudflare DNS,
+api.aurorapartstogo.com,443,Cloudflare DNS,
+api.aurorapartstogo.com,443,Origin Server 1,104.218.145.145
+api.myauroraplus.com,443,Cloudflare DNS,
+api.myauroraplus.com,443,Origin Server 1,
+api.partsxpressnet.com,443,Cloudflare DNS,
+api.partsxpressnet.com,443,Origin Server 1,
+api.fleetperform.com,443,Cloudflare DNS,
+api.fleetperform.com,443,Origin Server 1,
+staging.myauroraplus.com,443,Cloudflare DNS,
+staging.myauroraplus.com,443,Origin Server 1,104.218.145.140
+staging.fleetperform.com,443,Cloudflare DNS,
+staging.fleetperform.com,443,Origin Server 1,104.218.145.140
+staging.partsxpressnet.com,443,Cloudflare DNS,
+staging.partsxpressnet.com,443,Origin Server 1,104.218.145.140
+api-stage.myauroraplus.com,443,Cloudflare DNS,
+api-stage.myauroraplus.com,443,Origin Server 1,104.218.145.141
+api-stage.fleetperform.com,443,Cloudflare DNS,
+api-stage.fleetperform.com,443,Origin Server 1,104.218.145.141
+api-stage.partsxpressnet.com,443,Cloudflare DNS,
+api-stage.partsxpressnet.com,443,Origin Server 1,104.218.145.141
+intranetstage.auroraparts.com,443,Cloudflare DNS,
+intranetstage.auroraparts.com,443,Origin Server 1,104.218.145.139
+testing.myauroraplus.com,443,Cloudflare DNS,
+testing.myauroraplus.com,443,Origin Server 1,104.218.145.146  
+testing.fleetperform.com,443,Cloudflare DNS,
+testing.fleetperform.com,443,Origin Server 1,104.218.145.146  
+testing.partsxpressnet.com,443,Cloudflare DNS,
+testing.partsxpressnet.com,443,Origin Server 1,104.218.145.146  
+testing.aurorapartstogo.com,443,Cloudflare DNS,
+testing.aurorapartstogo.com,443,Origin Server 1,104.218.145.146  

@@ -1,0 +1,7 @@
+# One domain per line. Optionally append :port (default is 443).
+# Lines starting with # are ignored.
+
+example.com
+shop.example.com
+api.example.com:8443
+mail.example.com

@@ -1,0 +1,26 @@
+{
+  "_comment": "Copy this file to email_config.json and fill in your details.",
+
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "use_ssl": false,
+
+  "smtp_user": "you@gmail.com",
+  "smtp_password": "xxxx xxxx xxxx xxxx",
+
+  "from_addr": "you@gmail.com",
+  "to_addrs": [
+    "you@gmail.com",
+    "colleague@example.com"
+  ],
+
+  "notify_on": ["CRITICAL", "WARNING"],
+
+  "_smtp_presets": {
+    "Gmail (app password)":    { "host": "smtp.gmail.com",         "port": 587, "use_ssl": false },
+    "Office 365":              { "host": "smtp.office365.com",      "port": 587, "use_ssl": false },
+    "Outlook.com":             { "host": "smtp-mail.outlook.com",   "port": 587, "use_ssl": false },
+    "Yahoo":                   { "host": "smtp.mail.yahoo.com",     "port": 587, "use_ssl": false },
+    "Generic SSL (port 465)":  { "host": "mail.yourdomain.com",     "port": 465, "use_ssl": true  }
+  }
+}

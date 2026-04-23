@@ -1,0 +1,278 @@
+[
+  {
+    "domain": "partsxpressnet.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.145"
+      }
+    ]
+  },
+  {
+    "domain": "miccbusiness.auroraparts.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.147"
+      }
+    ]
+  },
+  {
+    "domain": "fleetperform.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.145"
+      }
+    ]
+  },
+  {
+    "domain": "myauroraplus.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.145"
+      }
+    ]
+  },
+  {
+    "domain": "auroraparts.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      }
+    ]
+  },
+  {
+    "domain": "api.aurorapartstogo.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.145"
+      }
+    ]
+  },
+  {
+    "domain": "api.myauroraplus.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": null
+      }
+    ]
+  },
+  {
+    "domain": "api.partsxpressnet.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": null
+      }
+    ]
+  },
+  {
+    "domain": "api.fleetperform.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": null
+      }
+    ]
+  },
+  {
+    "domain": "staging.myauroraplus.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.140"
+      }
+    ]
+  },
+  {
+    "domain": "staging.fleetperform.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.140"
+      }
+    ]
+  },
+  {
+    "domain": "staging.partsxpressnet.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.140"
+      }
+    ]
+  },
+  {
+    "domain": "api-stage.myauroraplus.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.141"
+      }
+    ]
+  },
+  {
+    "domain": "api-stage.fleetperform.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.141"
+      }
+    ]
+  },
+  {
+    "domain": "api-stage.partsxpressnet.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.141"
+      }
+    ]
+  },
+  {
+    "domain": "intranetstage.auroraparts.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.139"
+      }
+    ]
+  },
+  {
+    "domain": "testing.myauroraplus.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.146"
+      }
+    ]
+  },
+  {
+    "domain": "testing.fleetperform.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.146"
+      }
+    ]
+  },
+  {
+    "domain": "testing.partsxpressnet.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.146"
+      }
+    ]
+  },
+  {
+    "domain": "testing.aurorapartstogo.com",
+    "port": 443,
+    "checks": [
+      {
+        "label": "Cloudflare DNS",
+        "ip": null
+      },
+      {
+        "label": "Origin Server 1",
+        "ip": "104.218.145.146"
+      }
+    ]
+  }
+]
